@@ -491,7 +491,7 @@ footer{background:#050D15;padding:76px 0 32px;border-top:1px solid var(--line)}
   .nav-links a:after{display:none}
   .menu{display:block}
   .header-actions .whatsapp{display:none}
-  .section-head,.faq-layout{grid-template-columns:1fr;gap:28px}
+  .section-head,.faq-layout{grid-template-columns:minmax(0,1fr);gap:28px}
   .client-list{grid-template-columns:repeat(3,1fr)}
   .steps{grid-template-columns:repeat(2,1fr)}
   .included-grid{grid-template-columns:repeat(3,1fr)}
@@ -500,10 +500,10 @@ footer{background:#050D15;padding:76px 0 32px;border-top:1px solid var(--line)}
   .ops-item:nth-child(3){border-left:0;border-top:1px solid var(--line)}
   .proof-gallery{grid-template-columns:repeat(3,1fr)}
   .location-grid{grid-template-columns:repeat(2,1fr)}
-  .story.featured{grid-template-columns:1fr}
-  .story.testimonial-featured{grid-template-columns:1fr;gap:28px;padding:32px}
+  .story.featured{grid-template-columns:minmax(0,1fr)}
+  .story.testimonial-featured{grid-template-columns:minmax(0,1fr);gap:28px;padding:32px}
   .testimonial-profile{padding-right:0;padding-bottom:26px;border-right:0;border-bottom:1px solid var(--line)}
-  .contact-section .contact-card{grid-template-columns:1fr;gap:44px}
+  .contact-section .contact-card{grid-template-columns:minmax(0,1fr);gap:44px}
   .related-grid{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:680px){
@@ -517,20 +517,20 @@ footer{background:#050D15;padding:76px 0 32px;border-top:1px solid var(--line)}
   .hero-content{padding:88px 0}
   .actions{flex-direction:column}
   .btn{width:100%}
-  .trust-row{display:grid;grid-template-columns:1fr}
-  .clients-inner{grid-template-columns:1fr;padding:30px 0;gap:16px}
+  .trust-row{display:grid;grid-template-columns:minmax(0,1fr)}
+  .clients-inner{grid-template-columns:minmax(0,1fr);padding:30px 0;gap:16px}
   .client-list{grid-template-columns:1fr 1fr}
   .client-list span:last-child{grid-column:1/-1}
   section{padding:78px 0}
   .page-hero{padding:64px 0 54px}
-  .problem-grid,.steps,.industries,.included-grid,.services,.story-grid,.story-path,.insights-grid,.start-grid,.proof-strip,.proof-stack,.proof-gallery,.coverage-summary,.location-grid,.ops-band,.offer-grid,.contact-cards,.related-grid{grid-template-columns:1fr}
+  .problem-grid,.steps,.industries,.included-grid,.services,.story-grid,.story-path,.insights-grid,.start-grid,.proof-strip,.proof-stack,.proof-gallery,.coverage-summary,.location-grid,.ops-band,.offer-grid,.contact-cards,.related-grid{grid-template-columns:minmax(0,1fr)}
   .step{min-height:auto}
   .step-no{margin-bottom:30px}
   .included-card{min-height:150px}
   .included-card svg{margin-bottom:24px}
   .industry h3{margin-top:42px}
   .service{min-height:220px}
-  .process{grid-template-columns:1fr}
+  .process{grid-template-columns:minmax(0,1fr)}
   .process-item:before{margin-bottom:32px}
   .story,.story.featured{min-height:0}
   .story.testimonial-featured{padding:26px 22px;gap:24px}
@@ -545,7 +545,7 @@ footer{background:#050D15;padding:76px 0 32px;border-top:1px solid var(--line)}
   .contact-method a{text-align:left}
   .cta-grid{align-items:flex-start;flex-direction:column}
   .cta-grid .btn{width:100%}
-  .footer-grid{grid-template-columns:1fr;gap:38px}
+  .footer-grid{grid-template-columns:minmax(0,1fr);gap:38px}
   .offer-card,.contact-card,.inquiry-form,.inquiry-pro,.cta-box{padding:28px 22px}
   .sticky-contact{position:fixed;z-index:30;left:0;right:0;bottom:0;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px max(10px,env(safe-area-inset-left)) calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.98);border-top:1px solid var(--hairline);box-shadow:0 -10px 28px rgba(3,20,35,.16);backdrop-filter:blur(12px)}
   .sticky-contact a{min-height:50px;display:flex;align-items:center;justify-content:center;border-radius:12px;font:800 14px/1 "Manrope"}
